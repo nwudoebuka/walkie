@@ -7,7 +7,7 @@ A push-to-talk walkie-talkie app. Pick a name, join a channel and **hold the but
 ## Screenshot
 
 <p align="center">
- <img width="1080" height="2400" alt="Screenshot_20261204-111341" src="https://github.com/user-attachments/assets/182c38f4-bdd6-4dc0-9968-c2abfecb6d48" />
+ <img width="540" height="1200" alt="Screenshot_20261204-111341" src="https://github.com/user-attachments/assets/182c38f4-bdd6-4dc0-9968-c2abfecb6d48" />
 </p>
 
 ---
