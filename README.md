@@ -7,7 +7,7 @@ A push-to-talk walkie-talkie app. Pick a name, join a channel and **hold the but
 ## Screenshot
 
 <p align="center">
-  <img src="screenshots/channel-screen.png" alt="A channel screen on Android: two people online, the Catch me up button, a live transcript feed and the HOLD push-to-talk button" width="320">
+ <img width="1080" height="2400" alt="Screenshot_20261204-111341" src="https://github.com/user-attachments/assets/182c38f4-bdd6-4dc0-9968-c2abfecb6d48" />
 </p>
 
 ---
