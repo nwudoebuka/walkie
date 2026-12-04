@@ -3,7 +3,12 @@
 A push-to-talk walkie-talkie app. Pick a name, join a channel and **hold the button to talk**: everyone on the channel hears you live. Every transmission is transcribed a moment later, and **✨ Catch me up** summarises what you missed with an LLM.
 
 - **Live server:** `https://walkie-server.fly.dev` (WebSocket: `wss://walkie-server.fly.dev/v1/ws`)
-- **Demo video:** _coming soon_
+
+## Screenshot
+
+<p align="center">
+  <img src="screenshots/channel-screen.png" alt="A channel screen on Android: two people online, the Catch me up button, a live transcript feed and the HOLD push-to-talk button" width="320">
+</p>
 
 ---
 
@@ -48,6 +53,7 @@ A pnpm workspace with Turborepo.
 | [`packages/protocol`](packages/protocol) | Shared zod schemas: every HTTP payload, WebSocket message and the binary audio frame. The contract between app and server |
 | [`packages/tsconfig`](packages/tsconfig) | Shared strict TypeScript settings |
 | [`packages/eslint-config`](packages/eslint-config) | Shared lint rules, including each app's layer boundaries |
+| [`screenshots`](screenshots) | App screenshots used in this README |
 | [`deploy/redis`](deploy/redis) | The production Redis on Fly: Dockerfile, start script and `fly.toml` |
 | [`fly.toml`](fly.toml) | The production server on Fly |
 | [`docker-compose.yml`](docker-compose.yml) | Local Redis, or the whole backend in Docker |
