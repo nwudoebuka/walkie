@@ -1,0 +1,10 @@
+{
+  "extends": "@walkie/tsconfig/node.json",
+  "compilerOptions": {
+    "paths": {
+      "@core/*": ["./src/core/*"],
+      "@modules/*": ["./src/modules/*"]
+    }
+  },
+  "include": ["src", "test", "scripts", "tsup.config.ts", "vitest.config.ts"]
+}

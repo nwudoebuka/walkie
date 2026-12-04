@@ -1,0 +1,54 @@
+app = "walkie-server"
+primary_region = "ams"
+kill_signal = "SIGTERM"
+kill_timeout = 20
+
+[build]
+  dockerfile = "apps/server/Dockerfile"
+
+[env]
+  NODE_ENV = "production"
+  HOST = "0.0.0.0"
+  PORT = "3000"
+  TRUST_PROXY = "true"
+  LOG_LEVEL = "info"
+
+[processes]
+  api = "env PROCESS_ROLE=api node dist/main.js"
+  worker = "env PROCESS_ROLE=worker node dist/main.js"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["api"]
+
+  [http_service.concurrency]
+    type = "connections"
+    soft_limit = 800
+    hard_limit = 1000
+
+  [[http_service.checks]]
+    grace_period = "15s"
+    interval = "15s"
+    method = "GET"
+    path = "/readyz"
+    timeout = "5s"
+
+[checks]
+  [checks.worker_ready]
+    type = "http"
+    port = 3000
+    method = "GET"
+    path = "/readyz"
+    interval = "15s"
+    timeout = "5s"
+    grace_period = "15s"
+    processes = ["worker"]
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1

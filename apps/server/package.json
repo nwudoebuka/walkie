@@ -1,0 +1,39 @@
+{
+  "name": "@walkie/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/main.ts",
+    "build": "tsup",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "simulate": "tsx scripts/simulate-ptt.ts",
+    "test:redis": "REDIS_URL_TEST=${REDIS_URL_TEST:-redis://localhost:6379} vitest run test/integration/redis-adapters.test.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/websocket": "^11.3.8",
+    "@walkie/protocol": "workspace:*",
+    "bullmq": "^6.7.10",
+    "fastify": "^5.12.8",
+    "ioredis": "^6.1.1",
+    "jose": "^6.2.19",
+    "pino": "^10.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.2",
+    "@walkie/eslint-config": "workspace:*",
+    "@walkie/tsconfig": "workspace:*",
+    "eslint": "^10.16.0",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

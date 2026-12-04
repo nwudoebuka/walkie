@@ -1,0 +1,31 @@
+{
+  "extends": [
+    "expo/tsconfig.base",
+    "@walkie/tsconfig/strict.json"
+  ],
+  "compilerOptions": {
+    "paths": {
+      "@features/*": [
+        "./src/features/*"
+      ],
+      "@core/*": [
+        "./src/core/*"
+      ],
+      "@shared/*": [
+        "./src/shared/*"
+      ],
+      "@providers/*": [
+        "./src/providers/*"
+      ]
+    },
+    "types": [
+      "jest"
+    ]
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ]
+}

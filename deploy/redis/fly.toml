@@ -1,0 +1,16 @@
+app = "walkie-redis"
+primary_region = "ams"
+kill_signal = "SIGTERM"
+kill_timeout = 30
+
+[build]
+  dockerfile = "Dockerfile"
+
+[mounts]
+  source = "redis_data"
+  destination = "/data"
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1

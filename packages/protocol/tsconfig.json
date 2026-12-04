@@ -1,0 +1,4 @@
+{
+  "extends": "@walkie/tsconfig/library.json",
+  "include": ["src", "test"]
+}

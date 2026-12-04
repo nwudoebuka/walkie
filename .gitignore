@@ -1,0 +1,26 @@
+node_modules/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+.DS_Store
+
+.env*
+!.env.example
+
+storage/
+
+# personal Claude Code settings
+.claude/settings.local.json
+
+# logs and local caches
+*.log
+.eslintcache
+dump.rdb
+
+# signing keys anywhere in the repo, not just mobile
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
